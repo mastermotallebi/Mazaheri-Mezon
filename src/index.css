@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+/* Complete Isfahan haft-rang tile palette extracted directly from Mazaheri Mezon logo:
+   - Royal Lapis Blue: #0F2D52 / #173E6E
+   - Isfahan Turquoise (Firoozeh): #147075 (accessible fill) / #1D8A8E (ring & glow)
+   - Burnished Antique Gold (rim & 2030): #9E7B2D / #D9BC75
+   - Pomegranate Terracotta (floral medallions): #A63A24
+   - Persian Emerald (leaf motifs): #236B40 / #2B7A4B
+   - Warm Parchment Ivory (center ground): #F4F1E8 */
+:root {
+  --brand-primary: #147075;
+  --brand-primary-hover: #0e575b;
+  --brand-primary-soft: rgba(20, 112, 117, 0.11);
+  --brand-turquoise-bright: #1d8a8e;
+  --brand-secondary: #9e7b2d;
+  --brand-gold: #c9a858;
+  --brand-gold-light: #e0c57e;
+  --brand-accent-warm: #a63a24;
+  --brand-accent-warm-hover: #8a2e1b;
+  --brand-accent-warm-soft: rgba(166, 58, 36, 0.1);
+  --brand-emerald: #236b40;
+  --brand-background: #f4f1e8;
+  --brand-surface: #ffffff;
+  --brand-surface-alt: #eae5d8;
+  --brand-text: #13263c;
+  --brand-muted: #525b63;
+  --brand-border: #dfd7c4;
+  --brand-dark: #0f2d52;
+  --brand-dark-elevated: #173e6e;
+}
+
+@layer base {
+  html {
+    font-family: "Vazirmatn", "IRANSansX", "Segoe UI", Tahoma, sans-serif;
+    background-color: var(--brand-background);
+    color: var(--brand-text);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--brand-background);
+    color: var(--brand-text);
+    overflow-x: clip;
+    margin: 0;
+  }
+
+  button,
+  a,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand-primary);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly inside horizontal product/story carousels */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Isfahan mosaic tile-inspired geometric pattern flanking the hero banner */
+.hero-geo-pattern {
+  background-image:
+    radial-gradient(circle at 2px 2px, rgba(20, 112, 117, 0.12) 1.5px, transparent 0),
+    radial-gradient(circle at 16px 16px, rgba(158, 123, 45, 0.13) 1.5px, transparent 0),
+    radial-gradient(circle at 16px 2px, rgba(166, 58, 36, 0.08) 1px, transparent 0),
+    radial-gradient(circle at 2px 16px, rgba(15, 45, 82, 0.09) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+/* Subtle antique-gold mosaic divider stripe inspired by the logo's outer rim */
+.logo-mosaic-stripe {
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    #0f2d52 0%,
+    #1d8a8e 22%,
+    #c9a858 42%,
+    #a63a24 58%,
+    #2b7a4b 78%,
+    #0f2d52 100%
+  );
+}
+
+/* Circular story ring mirroring the exact mosaic wheel colors of the Mazaheri logo */
+.logo-story-ring {
+  background: conic-gradient(
+    from 210deg,
+    #c9a858,
+    #1d8a8e,
+    #0f2d52,
+    #a63a24,
+    #2b7a4b,
+    #c9a858
+  );
+}
+
+/* Subtle deep lapis tile background texture for dark sections */
+.lapis-tile-surface {
+  background-color: var(--brand-dark);
+  background-image:
+    radial-gradient(circle at 12px 12px, rgba(201, 168, 88, 0.09) 1.2px, transparent 0),
+    radial-gradient(circle at 28px 28px, rgba(29, 138, 142, 0.12) 1.5px, transparent 0);
+  background-size: 36px 36px;
+}
+
+/* Marquee keyframes for dual-row fabric & style showcase */
+@keyframes marquee-ltr {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-rtl {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee-forward {
+  animation: marquee-ltr 38s linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marquee-rtl 42s linear infinite;
+}
+
+.marquee-paused .animate-marquee-forward,
+.marquee-paused .animate-marquee-reverse {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee-forward,
+  .animate-marquee-reverse {
+    animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

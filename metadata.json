@@ -1,0 +1,8 @@
+{
+  "name": "مزون مظاهری",
+  "description": "پیش‌نمایش فروشگاه اینترنتی مزون مظاهری— فروش انواع پوشاک زنانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

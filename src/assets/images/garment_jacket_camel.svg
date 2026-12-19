@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="کت نیمه‌رسمی تک‌دکمه مدل نگین">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F6F2"/>
+      <stop offset="100%" stop-color="#EFECE4"/>
+    </linearGradient>
+    <linearGradient id="camel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C8A27A"/>
+      <stop offset="55%" stop-color="#B08960"/>
+      <stop offset="100%" stop-color="#926E48"/>
+    </linearGradient>
+    <linearGradient id="lining" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5E4530"/>
+      <stop offset="100%" stop-color="#453222"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#2B2118" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <!-- Back neckline lining -->
+    <path d="M256 64 Q300 54 344 64 L340 94 L300 198 L260 94 Z" fill="url(#lining)"/>
+    <!-- Sleeves -->
+    <path d="M214 82 L176 92 C164 176 154 276 146 364 L194 368 C206 286 218 206 228 158 Z" fill="url(#camel)" stroke="#7E5D3B" stroke-width="1"/>
+    <path d="M386 82 L424 92 C436 176 446 276 454 364 L406 368 C394 286 382 206 372 158 Z" fill="url(#camel)" stroke="#7E5D3B" stroke-width="1"/>
+    <!-- Body -->
+    <path d="M214 82 L256 64 L300 202 L344 64 L386 82 L374 166 C378 238 390 318 398 386 L300 392 L202 386 C210 318 222 238 226 166 Z" fill="url(#camel)" stroke="#7E5D3B" stroke-width="1"/>
+    <!-- Subtle inner shadow overlay -->
+    <path d="M300 202 L300 392" stroke="#755536" stroke-width="1.4"/>
+    <!-- Notched lapels -->
+    <path d="M256 64 L234 106 L252 126 L242 138 L300 232 L274 104 Z" fill="#C29A71" stroke="#7E5D3B" stroke-width="1.1" stroke-linejoin="round"/>
+    <path d="M344 64 L366 106 L348 126 L358 138 L300 232 L326 104 Z" fill="#BE966D" stroke="#7E5D3B" stroke-width="1.1" stroke-linejoin="round"/>
+    <!-- Center antique gold single button -->
+    <circle cx="300" cy="242" r="7" fill="#9A7836" stroke="#6E5320" stroke-width="1.2"/>
+    <circle cx="298" cy="240" r="2.2" fill="#D9BE7B" opacity="0.75"/>
+    <!-- Tailored darts -->
+    <path d="M248 188 Q242 260 236 330" fill="none" stroke="#856340" stroke-width="1.2" opacity="0.7"/>
+    <path d="M352 188 Q358 260 364 330" fill="none" stroke="#856340" stroke-width="1.2" opacity="0.7"/>
+    <!-- Flap pockets -->
+    <path d="M222 294 L274 298 L272 314 L220 310 Z" fill="#A67E56" stroke="#7E5D3B" stroke-width="1"/>
+    <path d="M378 294 L326 298 L328 314 L380 310 Z" fill="#A67E56" stroke="#7E5D3B" stroke-width="1"/>
+    <!-- Cuff decorative buttons -->
+    <circle cx="164" cy="348" r="2.8" fill="#8C6D31"/>
+    <circle cx="165" cy="338" r="2.8" fill="#8C6D31"/>
+    <circle cx="436" cy="348" r="2.8" fill="#8C6D31"/>
+    <circle cx="435" cy="338" r="2.8" fill="#8C6D31"/>
+    <!-- Shoulder highlight -->
+    <path d="M214 84 L252 68" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M348 68 L386 84" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="بامبر اورسایز زیپ‌دار مدل رادین">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F6F2"/>
+      <stop offset="100%" stop-color="#EFECE4"/>
+    </linearGradient>
+    <linearGradient id="charcoal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#485059"/>
+      <stop offset="55%" stop-color="#30363E"/>
+      <stop offset="100%" stop-color="#1E2329"/>
+    </linearGradient>
+    <linearGradient id="rib" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#272D34"/>
+      <stop offset="100%" stop-color="#181C21"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#111519" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <!-- Ribbed collar -->
+    <path d="M254 68 Q300 48 346 68 L342 94 Q300 108 258 94 Z" fill="url(#rib)" stroke="#111418" stroke-width="1"/>
+    <!-- Ribbed collar lines -->
+    <path d="M270 64 V92 M282 60 V94 M294 58 V96 M306 58 V96 M318 60 V94 M330 64 V92" stroke="#454D56" stroke-width="0.9" opacity="0.5"/>
+    <!-- Left oversized sleeve -->
+    <path d="M214 86 C162 100 128 164 128 248 L142 340 L192 336 C198 282 206 218 220 168 Z" fill="url(#charcoal)" stroke="#181C21" stroke-width="1"/>
+    <rect x="142" y="330" width="50" height="28" rx="4" transform="rotate(-3 167 344)" fill="url(#rib)"/>
+    <!-- Right oversized sleeve -->
+    <path d="M386 86 C438 100 472 164 472 248 L458 340 L408 336 C402 282 394 218 380 168 Z" fill="url(#charcoal)" stroke="#181C21" stroke-width="1"/>
+    <rect x="408" y="330" width="50" height="28" rx="4" transform="rotate(3 433 344)" fill="url(#rib)"/>
+    <!-- Main body -->
+    <path d="M214 86 L258 92 Q300 108 342 92 L386 86 L392 172 C398 238 400 296 392 346 L208 346 C200 296 202 238 208 172 Z" fill="url(#charcoal)" stroke="#181C21" stroke-width="1"/>
+    <!-- Ribbed hem -->
+    <rect x="208" y="338" width="184" height="32" rx="6" fill="url(#rib)" stroke="#111418" stroke-width="1"/>
+    <!-- Ribbing ticks -->
+    <path d="M226 340 V368 M246 340 V368 M266 340 V368 M286 340 V368 M314 340 V368 M334 340 V368 M354 340 V368 M374 340 V368" stroke="#4A535E" stroke-width="1" opacity="0.45"/>
+    <!-- Metallic brushed bronze center zipper -->
+    <rect x="296" y="101" width="8" height="268" fill="#B09362"/>
+    <line x1="300" y1="101" x2="300" y2="369" stroke="#6E5732" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <rect x="294" y="108" width="12" height="16" rx="3" fill="#C9AD7B" stroke="#6E5732" stroke-width="0.9"/>
+    <!-- Slant welt pockets -->
+    <path d="M234 252 L254 304" stroke="#181C21" stroke-width="5" stroke-linecap="round"/>
+    <path d="M235 253 L253 303" stroke="#5B6570" stroke-width="1" stroke-linecap="round"/>
+    <path d="M366 252 L346 304" stroke="#181C21" stroke-width="5" stroke-linecap="round"/>
+    <path d="M365 253 L347 303" stroke="#5B6570" stroke-width="1" stroke-linecap="round"/>
+    <!-- Utility sleeve zip pocket -->
+    <rect x="148" y="182" width="24" height="44" rx="4" fill="#2A3038" stroke="#1A1E24" stroke-width="1" transform="rotate(8 160 204)"/>
+    <line x1="154" y1="184" x2="154" y2="224" stroke="#B09362" stroke-width="1.6" transform="rotate(8 160 204)"/>
+    <!-- Fabric sheen highlights -->
+    <path d="M234 114 C224 166 222 224 226 276" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="7" stroke-linecap="round"/>
+    <path d="M366 114 C376 166 378 224 374 276" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

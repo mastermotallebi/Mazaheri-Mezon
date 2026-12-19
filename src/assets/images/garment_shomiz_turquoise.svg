@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="شومیز آستین‌حجم‌دار کتان مدل فیروزه">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F6F2"/>
+      <stop offset="100%" stop-color="#EFECE4"/>
+    </linearGradient>
+    <linearGradient id="fabric" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B8B92"/>
+      <stop offset="55%" stop-color="#276F76"/>
+      <stop offset="100%" stop-color="#1B555B"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0C2C30" stop-opacity="0.22"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#1A262D" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <!-- Collar back -->
+    <path d="M254 68 Q300 54 346 68 L342 88 Q300 76 258 88 Z" fill="#184C52"/>
+    <!-- Left puff sleeve -->
+    <path d="M242 86 C192 94 148 148 134 226 C126 270 132 308 148 332 L182 326 C192 280 206 218 228 176 Z" fill="url(#fabric)"/>
+    <path d="M148 328 L182 322 L184 346 L149 352 Z" fill="#216167" stroke="#184C52" stroke-width="1"/>
+    <!-- Right puff sleeve -->
+    <path d="M358 86 C408 94 452 148 466 226 C474 270 468 308 452 332 L418 326 C408 280 394 218 372 176 Z" fill="url(#fabric)"/>
+    <path d="M452 328 L418 322 L416 346 L451 352 Z" fill="#216167" stroke="#184C52" stroke-width="1"/>
+    <!-- Main body -->
+    <path d="M242 86 L258 80 Q300 94 342 80 L358 86 L374 176 C378 242 384 316 388 372 Q300 392 212 372 C216 316 222 242 226 176 Z" fill="url(#fabric)"/>
+    <path d="M242 86 L258 80 Q300 94 342 80 L358 86 L374 176 C378 242 384 316 388 372 Q300 392 212 372 C216 316 222 242 226 176 Z" fill="url(#shade)"/>
+    <!-- Front collar flaps -->
+    <path d="M254 68 L300 106 L278 122 L242 86 Z" fill="#327F86" stroke="#1A5459" stroke-width="1.2"/>
+    <path d="M346 68 L300 106 L322 122 L358 86 Z" fill="#327F86" stroke="#1A5459" stroke-width="1.2"/>
+    <!-- Placket -->
+    <rect x="292" y="102" width="16" height="278" fill="#23666D" stroke="#164A50" stroke-width="0.9"/>
+    <!-- Mother of pearl buttons -->
+    <g fill="#F6F1E6" stroke="#C5B99E" stroke-width="0.8">
+      <circle cx="300" cy="126" r="3.4"/>
+      <circle cx="300" cy="166" r="3.4"/>
+      <circle cx="300" cy="206" r="3.4"/>
+      <circle cx="300" cy="246" r="3.4"/>
+      <circle cx="300" cy="286" r="3.4"/>
+      <circle cx="300" cy="326" r="3.4"/>
+    </g>
+    <!-- Soft drapery folds -->
+    <path d="M248 160 C246 228 242 302 238 368" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="3" stroke-linecap="round"/>
+    <path d="M352 162 C356 232 360 302 362 368" fill="none" stroke="#0C2C30" stroke-opacity="0.22" stroke-width="3" stroke-linecap="round"/>
+    <path d="M272 190 C272 252 270 318 268 372" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="2" stroke-linecap="round"/>
+    <path d="M328 190 C328 252 330 318 332 372" fill="none" stroke="#0C2C30" stroke-opacity="0.16" stroke-width="2" stroke-linecap="round"/>
+    <!-- Sleeve gather lines -->
+    <path d="M168 156 C160 212 158 268 160 322" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M432 156 C440 212 442 268 440 322" fill="none" stroke="#0C2C30" stroke-opacity="0.18" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Cuff buttons -->
+    <circle cx="166" cy="336" r="2.6" fill="#F6F1E6" stroke="#C5B99E" stroke-width="0.7"/>
+    <circle cx="434" cy="336" r="2.6" fill="#F6F1E6" stroke="#C5B99E" stroke-width="0.7"/>
+    <!-- Subtle hem stitching -->
+    <path d="M214 366 Q300 386 386 366" fill="none" stroke="#16464C" stroke-width="1" stroke-dasharray="4 3" opacity="0.6"/>
+  </g>
+</svg>

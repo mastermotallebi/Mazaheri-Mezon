@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="شلوار راسته کرپ قدنود مدل سرو">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F6F2"/>
+      <stop offset="100%" stop-color="#EFECE4"/>
+    </linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E364D"/>
+      <stop offset="45%" stop-color="#162B3E"/>
+      <stop offset="100%" stop-color="#102130"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#121E2A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <!-- Waistband -->
+    <path d="M226 42 H374 L376 68 H224 Z" fill="#132536" stroke="#0C1925" stroke-width="1"/>
+    <!-- Left leg -->
+    <path d="M224 68 H300 V158 L286 398 H222 C216 290 214 176 224 68 Z" fill="url(#navy)" stroke="#0C1925" stroke-width="1"/>
+    <!-- Right leg -->
+    <path d="M300 68 H376 C386 176 384 290 378 398 H314 L300 158 Z" fill="url(#navy)" stroke="#0C1925" stroke-width="1"/>
+    <!-- Pressed front creases -->
+    <line x1="258" y1="74" x2="254" y2="394" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+    <line x1="342" y1="74" x2="346" y2="394" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+    <!-- Side slash pockets -->
+    <path d="M227 72 Q242 104 236 138" fill="none" stroke="#09131C" stroke-width="2.2"/>
+    <path d="M373 72 Q358 104 364 138" fill="none" stroke="#09131C" stroke-width="2.2"/>
+    <!-- Fly seam -->
+    <path d="M300 68 V142 Q300 156 292 158" fill="none" stroke="#09131C" stroke-width="1.6"/>
+    <!-- Belt loops -->
+    <g fill="#1D364D" stroke="#0B1722" stroke-width="0.7">
+      <rect x="234" y="42" width="6" height="27"/>
+      <rect x="272" y="42" width="6" height="27"/>
+      <rect x="322" y="42" width="6" height="27"/>
+      <rect x="360" y="42" width="6" height="27"/>
+    </g>
+    <!-- Subtle waistband button -->
+    <circle cx="294" cy="55" r="4" fill="#9A7E42" stroke="#685225" stroke-width="0.8"/>
+    <!-- Hem cuffs -->
+    <path d="M222 384 H287 M313 384 H378" stroke="#09131C" stroke-width="1" stroke-dasharray="4 3" opacity="0.6"/>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="شومیز یقه کراواتی حریر مدل یاس">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F6F2"/>
+      <stop offset="100%" stop-color="#EFECE4"/>
+    </linearGradient>
+    <linearGradient id="blush" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7C9C0"/>
+      <stop offset="55%" stop-color="#D7B1A6"/>
+      <stop offset="100%" stop-color="#C19487"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#3B2924" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <!-- Soft back neck -->
+    <path d="M256 66 Q300 54 344 66 L342 86 Q300 76 258 86 Z" fill="#B5877A"/>
+    <!-- Left bishop sleeve -->
+    <path d="M242 84 C194 94 152 152 142 232 C136 278 144 318 158 338 L188 332 C196 284 210 220 228 176 Z" fill="url(#blush)"/>
+    <path d="M156 332 L188 326 L190 348 L158 354 Z" fill="#C99E92" stroke="#AE8174" stroke-width="0.9"/>
+    <!-- Right bishop sleeve -->
+    <path d="M358 84 C406 94 448 152 458 232 C464 278 456 318 442 338 L412 332 C404 284 390 220 372 176 Z" fill="url(#blush)"/>
+    <path d="M444 332 L412 326 L410 348 L442 354 Z" fill="#C99E92" stroke="#AE8174" stroke-width="0.9"/>
+    <!-- Main body -->
+    <path d="M242 84 L260 78 Q300 94 340 78 L358 84 L374 176 C378 242 384 318 390 374 Q300 392 210 374 C216 318 222 242 226 176 Z" fill="url(#blush)"/>
+    <!-- Tie bow neckline (یقه کراواتی) -->
+    <path d="M258 66 Q300 84 342 66 L342 82 Q300 100 258 82 Z" fill="#CF9F92" stroke="#B08174" stroke-width="0.9"/>
+    <path d="M294 88 C264 76 244 96 254 114 C264 130 286 112 296 98 Z" fill="#E3C1B7" stroke="#B58679" stroke-width="1"/>
+    <path d="M306 88 C336 76 356 96 346 114 C336 130 314 112 304 98 Z" fill="#E3C1B7" stroke="#B58679" stroke-width="1"/>
+    <!-- Flowing tie tails -->
+    <path d="M296 96 C284 148 278 206 270 254 L288 260 C294 210 298 152 302 98 Z" fill="#D4ACA0" stroke="#B58679" stroke-width="0.9"/>
+    <path d="M304 96 C318 152 326 208 334 256 L316 262 C310 212 304 152 300 98 Z" fill="#E1BEB4" stroke="#B58679" stroke-width="0.9"/>
+    <ellipse cx="300" cy="92" rx="9" ry="7" fill="#CB9E91" stroke="#A6786B" stroke-width="0.9"/>
+    <!-- Soft drape highlights -->
+    <path d="M244 168 C242 232 238 302 234 368" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
+    <path d="M356 168 C358 232 362 302 364 368" fill="none" stroke="#8C6256" stroke-opacity="0.18" stroke-width="3" stroke-linecap="round"/>
+    <!-- Hem stitch -->
+    <path d="M214 368 Q300 386 386 368" fill="none" stroke="#A87B6E" stroke-width="1" stroke-dasharray="4 3" opacity="0.6"/>
+  </g>
+</svg>
